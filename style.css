@@ -1,0 +1,47 @@
+/* ========================= */
+/* General Page Styling */
+/* ========================= */
+
+body{
+    background-color:#f8f9fa;
+}
+
+
+/* ========================= */
+/* Profile Image Styling */
+/* ========================= */
+
+.profile-image{
+
+    width:150px;
+    height:150px;
+
+    border-radius:50%;
+
+    border:3px solid #0d6efd;
+
+    object-fit:cover;
+
+}
+
+
+/* ========================= */
+/* Card Styling */
+/* ========================= */
+
+.card{
+
+    border-radius:10px;
+
+}
+
+
+/* ========================= */
+/* Footer Styling */
+/* ========================= */
+
+footer{
+
+    margin-top:40px;
+
+}
